@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SignCollapse.primary_iff",
+    "SignCollapse.norm_mod_four",
+    "SignCollapse.norm_mod_eight",
+    "SignCollapse.quarter_eq_e",
+    "SignCollapse.e_eq_im",
+    "SignCollapse.primary_mul",
+    "SignCollapse.e_mul",
+    "SignCollapse.class_dichotomy",
+    "SignCollapse.sign_collapse",
+    "SignCollapse.class_return",
+    "SignCollapse.mobius_sum",
+    "SignCollapse.sieve_factor",
+    "SignCollapse.sq_of_twisted_mul",
+    "SignCollapse.liouville_pointwise",
+    "SignCollapse.liouville_series"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
