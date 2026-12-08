@@ -32,8 +32,8 @@ sources:
   authors:
   - Joseph S. Farland
   type: article
-  location: 'Companion paper, to be posted on Zenodo (2026); its DOI will be added here at release. Title: The sign
-    collapse and the Liouville twist for quartic Gauss sums, formalized in Lean.'
+  location: 'Companion paper, Zenodo (2026), doi:10.5281/zenodo.24988161 (all versions; v1.0 is doi:10.5281/zenodo.24988162).
+    Title: The sign collapse and the Liouville twist for quartic Gauss sums, formalized in Lean.'
   relationship: formalizes
   note: Section 'The formalization' of the paper lists the Lean name of every formalized statement; the alignment
     below gives the same correspondence.

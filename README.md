@@ -2,7 +2,9 @@
 
 Lean 4 / Mathlib formalization of the sign bookkeeping and the Liouville twist for normalized quartic Gauss sums over `Z[i]`, in the setting of C. David, A. Dunn, A. Hamieh and H. Lin, *Quartic Gauss sums over primes and metaplectic theta functions* (arXiv:2306.11875v5), here DDHL.
 
-Companion paper: J. S. Farland, *The sign collapse and the Liouville twist for quartic Gauss sums, formalized in Lean* (to be posted on Zenodo, 2026; the DOI will be added at release).
+Companion paper: J. S. Farland, *The sign collapse and the Liouville twist for quartic Gauss sums, formalized in Lean* (Zenodo, 2026), doi:[10.5281/zenodo.24988161](https://doi.org/10.5281/zenodo.24988161).
+
+Software archive: doi:[10.5281/zenodo.24987819](https://doi.org/10.5281/zenodo.24987819) (all versions).
 
 `λ = 1 + i`. An element `x` of `Z[i]` is primary if `x ≡ 1 (mod λ³)`, and then `x ≡ 1` or `1 + λ³ (mod 4)`, the two classes `β`. `e(x) = [N(x) ≡ 5 (mod 8)]`, and `C(x, y) = ((N(x) - 1)/4)((N(y) - 1)/4)` is DDHL's (3.3).
 
