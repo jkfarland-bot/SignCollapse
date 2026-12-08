@@ -98,7 +98,7 @@ fidelity:
     nothing about squarefreeness or coprimality. The field status.axioms lists axioms beyond Lean''s standard propext,
     Quot.sound and Classical.choice, which the proofs use; there are none.'
 review:
-  status: self-assessed
+  status: agent-reviewed
   reviewers:
   - Joseph S. Farland
   notes: 'The definitions in SignCollapse/Challenge.lean are copied verbatim from the development. Comparator checks
