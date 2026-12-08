@@ -32,6 +32,15 @@ Squares and the Liouville twist (`SignCollapse/Squares.lean`), with abstract hyp
 - `liouville_pointwise`: if `g(c)² = λ u n` with `λ = ±1`, `|u| = 1`, `n > 0`, and `g(ν, c) = r̄ g(c)` with `r⁴ = 1`, then `g(ν, c) ū = λ r² conj(g(ν, c))`, where `r² = (ν/c)₂`.
 - `liouville_series`: over a finite set of moduli closed under an involution `c ↦ c̄` preserving `λ` and the weights, with `conj(g(c)) = ε g(c̄)`, `Σ_c g(c) ū_c w_c = ε Σ_c λ(c) g(c) w_c`: the `ℓ = 1` series is `ε` times the Liouville twist of the `ℓ = 0` series.
 
+The degree-two case (`SignCollapse/Inert.lean`). For an inert prime `q ≡ 3 (mod 4)`, `Z[i]/(q)` is a field with `q²` elements, the quartic residue symbol is a character `χ` with `χ⁴ = 1`, and the additive character `d ↦ e(-Tr(d)/q)` of `g₄(1, -q)` is invariant under the Frobenius. For any finite field `F` with `q²` elements, `q ≡ 3 (mod 4)` its characteristic:
+
+- `neg_one_eq_pow_succ`: `-1 = y^{q+1}` for some `y ∈ F`.
+- `char_neg_one`: `χ(-1) = 1` for every `χ` with `χ⁴ = 1`.
+- `star_gaussSum_inert`: if `ψ(x^q) = ψ(x)` for all `x`, the Gauss sum `g(χ, ψ)` is real.
+- `gaussSum_inert_sq`: if moreover `χ ≠ 1` and `ψ` is primitive, `(g(χ, ψ)/q)² = 1`.
+
+So `g̃(-q) = ±1` and `g̃(-q)² = 1 = -c/|c|` at `c = -q`: the hypothesis of `sq_of_twisted_mul` at the primes of degree two is proved, not assumed.
+
 Toolchain: `leanprover/lean4:v4.35.0`, Mathlib `v4.35.0`.
 
 ```

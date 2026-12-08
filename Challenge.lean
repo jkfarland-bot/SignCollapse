@@ -134,4 +134,33 @@ theorem liouville_series {ι : Type*} (M : Finset ι) (bar : ι → ι)
     ∑ c ∈ M, g c * conj (u c) * w c = ε * ∑ c ∈ M, lamL c * g c * w c := by
   sorry
 
+/-- In a field with `q²` elements, `q` odd, `-1` is a `(q + 1)`-th power. -/
+theorem neg_one_eq_pow_succ {F : Type*} [Field F] [Fintype F] {q : ℕ} (hq : Odd q) (hq3 : 3 ≤ q)
+    (hcard : Fintype.card F = q ^ 2) :
+    ∃ y : F, y ^ (q + 1) = -1 := by
+  sorry
+
+/-- **`χ(-1) = 1`** for a character with `χ⁴ = 1` on a field with `q²` elements, `q ≡ 3 (mod 4)`. -/
+theorem char_neg_one {F : Type*} [Field F] [Fintype F] {p : ℕ} (hcard : Fintype.card F = p ^ 2)
+    (hp4 : p % 4 = 3) {χ : MulChar F ℂ}
+    (hχ : χ ^ 4 = 1) : χ (-1) = 1 := by
+  sorry
+
+/-- **The Gauss sum at an inert prime is real.** For a field `F` with `q²` elements, `q ≡ 3 (mod 4)`
+its characteristic, a character `χ` with `χ⁴ = 1`, and an additive character `ψ` invariant under
+the Frobenius, `conj(g(χ, ψ)) = g(χ, ψ)`. -/
+theorem star_gaussSum_inert {F : Type*} [Field F] [Fintype F] {p : ℕ} [hp : Fact p.Prime] [CharP F p]
+    (hcard : Fintype.card F = p ^ 2) (hp4 : p % 4 = 3)
+    {χ : MulChar F ℂ} (hχ : χ ^ 4 = 1) {ψ : AddChar F ℂ} (hψ : ∀ x, ψ (x ^ p) = ψ x) :
+    star (gaussSum χ ψ) = gaussSum χ ψ := by
+  sorry
+
+/-- **`g̃(-q)² = 1`.** For `χ ≠ 1` and `ψ` primitive, `(g(χ, ψ)/q)² = 1`. -/
+theorem gaussSum_inert_sq {F : Type*} [Field F] [Fintype F] {p : ℕ} [hp : Fact p.Prime] [CharP F p]
+    (hcard : Fintype.card F = p ^ 2) (hp4 : p % 4 = 3)
+    {χ : MulChar F ℂ} (hχ : χ ^ 4 = 1) (hχ1 : χ ≠ 1) {ψ : AddChar F ℂ}
+    (hψ : ∀ x, ψ (x ^ p) = ψ x) (hprim : ψ.IsPrimitive) :
+    (gaussSum χ ψ / p) ^ 2 = 1 := by
+  sorry
+
 end SignCollapse

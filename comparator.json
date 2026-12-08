@@ -16,7 +16,11 @@
     "SignCollapse.sieve_factor",
     "SignCollapse.sq_of_twisted_mul",
     "SignCollapse.liouville_pointwise",
-    "SignCollapse.liouville_series"
+    "SignCollapse.liouville_series",
+    "SignCollapse.neg_one_eq_pow_succ",
+    "SignCollapse.char_neg_one",
+    "SignCollapse.star_gaussSum_inert",
+    "SignCollapse.gaussSum_inert_sq"
   ],
   "definition_names": [],
   "permitted_axioms": [
