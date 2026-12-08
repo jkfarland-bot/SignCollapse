@@ -50,8 +50,8 @@ sources:
   location: arXiv:2306.11875v5 (2026), to appear in Algebra & Number Theory
   relationship: background
   note: The residue formula (8.13), Prop. 8.2, whose sign pattern collapseExp transcribes; the twist rule (3.4),
-    twisted multiplicativity (3.5), quadratic reciprocity (3.2) and the modulus (3.8), which enter the abstract
-    statements as hypotheses.
+    twisted multiplicativity (3.5), biquadratic reciprocity (3.2) and the modulus |g_4(c)| = mu^2(c) N(c)^{1/2}
+    (3.12), which justify the hypotheses of the abstract statements.
   author_endorsement: not-contacted
 related_formalizations:
 - id: https://github.com/jkfarland-bot/QuarticPairing
@@ -60,10 +60,11 @@ related_formalizations:
     with abstract hypotheses on g~ in the same style. No code is shared.
 status:
   scope: 'Formalized: Theorem A(1) to (4), Lemma 3.1, Propositions 3.2, 3.4, 3.5, 4.1, 5.1 and 5.2, Theorems 3.3
-    and 4.2 of the companion paper. The residue formula in Theorem A, Theorem B and Theorem C follow in the paper
-    from these and from facts of DDHL and Ireland-Rosen that are not formalized: the residue formula itself, the
-    twist rule, twisted multiplicativity, quadratic reciprocity in Z[i], the value of g~ at primes of degree one,
-    and the identification of Z[i]/(q) with a field of q^2 elements.'
+    and 4.2 of the companion paper. The residue formula in Theorem A, Theorem B and Theorem C are statements about
+    g_4 that follow in the paper from these and from facts of DDHL and Ireland-Rosen that are not formalized: the
+    residue formula itself, the twist rule, twisted multiplicativity, biquadratic reciprocity in Z[i], the modulus
+    and vanishing of g_4, the value of g~ at primes of degree one, and the identification of Z[i]/(q), the quartic
+    symbol and the additive character with the finite-field setting.'
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -90,7 +91,12 @@ fidelity:
     g_4 at composite moduli (sq_of_twisted_mul, liouville_pointwise, liouville_series) are abstract: the Gauss sums
     are complex numbers or functions on finite sets subject to the stated hypotheses. The inert-prime statements
     are for any finite field with q^2 elements whose characteristic q is 3 mod 4, with Mathlib''s gaussSum of a
-    MulChar and an AddChar; the Frobenius invariance of the additive character is a hypothesis.'
+    MulChar and an AddChar; the Frobenius invariance of the additive character is a hypothesis. mobius_sum and sieve_factor
+    are about abstract real norms over subsets of a finite set; the passage from divisors of alpha to subsets of
+    its prime factors (mu(d), N(d)) is in the paper. neg_one_eq_pow_succ assumes only that q is odd and at least
+    3, and char_neg_one does not assume p prime. sign_collapse and class_return assume the elements primary and
+    nothing about squarefreeness or coprimality. The field status.axioms lists axioms beyond Lean''s standard propext,
+    Quot.sound and Classical.choice, which the proofs use; there are none.'
 review:
   status: self-assessed
   reviewers:
@@ -99,8 +105,12 @@ review:
     the 19 theorems listed in comparator.json: the statement of each, together with the definitions it uses, must
     agree with the development. A copied definition is thus compared only through the selected theorems whose statements
     use it; comparator.json lists no definition targets. The script numerics/signcollapse_check.py checks the statements
-    on examples (see numerics/README.md); it is not part of the formal verification. No external referee has reviewed
-    the paper or the formalization.'
+    on examples (see numerics/README.md); it is not part of the formal verification. On 8 December 2026 every statement
+    of the Challenge file was compared with the companion paper, the README, this file and the numerics by an independent
+    reviewer, a separate instance of Claude Sonnet (Anthropic) with no part in writing the development; its report
+    is review/challenge_review_2026-12-08.md. It found no mismatch between the Lean statements and the paper; the
+    changes it required, in the paper, the README, this file and the numerics, were made before submission. This
+    is an AI review: no external human referee has reviewed the paper or the formalization.'
 alignment:
   namespace: SignCollapse
   statements:

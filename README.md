@@ -28,11 +28,11 @@ The sieve factor (`SignCollapse/Sieve.lean`), for the divisors of a squarefree `
 
 So the residue at level `α` is `μ²(α) N(α)⁻¹ ∏_{π | α} (1 + N(π)⁻¹)⁻¹ ψ_β(ν)`.
 
-Squares and the Liouville twist (`SignCollapse/Squares.lean`), with abstract hypotheses as in QuarticPairing:
+Squares and the Liouville twist (`SignCollapse/Squares.lean`), with abstract hypotheses as in QuarticPairing (the Gauss sums are complex numbers subject to the stated hypotheses; the facts of DDHL that justify them are not formalized):
 
 - `sq_of_twisted_mul`: if `G(∅) = 1`, `G({π})² = -u_π` at each prime and `G(insert π S) = σ G({π}) G(S)` with `σ² = 1`, then `G(S)² = (-1)^{|S|} ∏_{π ∈ S} u_π`. With `u_π = π/|π|`: `g̃(c)² = λ_L(c) c/|c|` on squarefree primary `c`, `λ_L(c) = (-1)^{ω(c)}`.
 - `liouville_pointwise`: if `g(c)² = λ u n` with `λ = ±1`, `|u| = 1`, `n > 0`, and `g(ν, c) = r̄ g(c)` with `r⁴ = 1`, then `g(ν, c) ū = λ r² conj(g(ν, c))`, where `r² = (ν/c)₂`.
-- `liouville_series`: over a finite set of moduli closed under an involution `c ↦ c̄` preserving `λ` and the weights, with `conj(g(c)) = ε g(c̄)`, `Σ_c g(c) ū_c w_c = ε Σ_c λ(c) g(c) w_c`: the `ℓ = 1` series is `ε` times the Liouville twist of the `ℓ = 0` series.
+- `liouville_series`: over a finite set of moduli (in the paper, the squarefree primary moduli of a class up to a norm bound) closed under an involution `c ↦ c̄` preserving `λ` and the weights, with `conj(g(c)) = ε g(c̄)`, `Σ_c g(c) ū_c w_c = ε Σ_c λ(c) g(c) w_c`: the `ℓ = 1` series is `ε` times the Liouville twist of the `ℓ = 0` series.
 
 The degree-two case (`SignCollapse/Inert.lean`). For an inert prime `q ≡ 3 (mod 4)`, `Z[i]/(q)` is a field with `q²` elements, the quartic residue symbol is a character `χ` with `χ⁴ = 1`, and the additive character `d ↦ e(-Tr(d)/q)` of `g₄(1, -q)` is invariant under the Frobenius. For any finite field `F` with `q²` elements, `q ≡ 3 (mod 4)` its characteristic:
 
@@ -41,7 +41,7 @@ The degree-two case (`SignCollapse/Inert.lean`). For an inert prime `q ≡ 3 (mo
 - `star_gaussSum_inert`: if `ψ(x^q) = ψ(x)` for all `x`, the Gauss sum `g(χ, ψ)` is real.
 - `gaussSum_inert_sq`: if moreover `χ ≠ 1` and `ψ` is primitive, `(g(χ, ψ)/q)² = 1`.
 
-So `g̃(-q) = ±1` and `g̃(-q)² = 1 = -c/|c|` at `c = -q`: the hypothesis of `sq_of_twisted_mul` at the primes of degree two is proved, not assumed.
+So `g̃(-q) = ±1` and `g̃(-q)² = 1 = -c/|c|` at `c = -q`. The Lean statements are proved for every such finite field; the identification of `Z[i]/(q)`, the quartic symbol and the additive character `e(-Tr(d)/q)` with that setting is made in the companion paper and is not formalized.
 
 Toolchain: `leanprover/lean4:v4.35.0`, Mathlib `v4.35.0`.
 
