@@ -1,6 +1,6 @@
 {
-  "challenge_module": "Challenge",
-  "solution_module": "Solution",
+  "challenge_module": "SignCollapse.Challenge",
+  "solution_module": "SignCollapse.Solution",
   "theorem_names": [
     "SignCollapse.primary_iff",
     "SignCollapse.norm_mod_four",

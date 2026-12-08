@@ -5,11 +5,13 @@ public import Mathlib
 @[expose] public section
 
 /-!
-# Sign collapse and the Liouville twist for quartic Gauss sums: statements
+# The sign collapse and the Liouville twist for quartic Gauss sums (statements)
 
-Statement surface for the Palomar registry. The definitions are copied verbatim from
-`SignCollapse/Defs.lean`. Each theorem is stated with `sorry`; `Solution.lean` proves it with the
-same name and type.
+This file is the statement surface for Lean's comparator. It imports only Mathlib. It restates the
+definitions of `SignCollapse/Defs.lean` verbatim and states each result with `sorry`;
+`SignCollapse/Solution.lean` proves every statement with the same name and type, using the
+development in `SignCollapse/`. Comparator checks the theorems listed in `comparator.json`, together
+with the definitions their statements use, against the development.
 -/
 
 open ComplexConjugate

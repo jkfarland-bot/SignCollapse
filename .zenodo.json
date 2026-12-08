@@ -1,0 +1,35 @@
+{
+  "title": "SignCollapse: a Lean 4 formalization of the sign collapse and the Liouville twist for quartic Gauss sums",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Farland, Joseph S.",
+      "orcid": "0009-0007-6809-804X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jkfarland-bot/SignCollapse",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "arXiv:2306.11875",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "quartic Gauss sums",
+    "Gaussian integers",
+    "Liouville function",
+    "residue formula",
+    "formal verification"
+  ],
+  "description": "Lean 4 / Mathlib formalization accompanying the paper 'The sign collapse and the Liouville twist for quartic Gauss sums, formalized in Lean'. David, Dunn, Hamieh and Lin (arXiv:2306.11875) give the residue at s = 5/4 of the series of quartic Gauss sums g_4(nu, c) over primary c = 0 mod alpha in a class beta mod 4 as a sum over the divisors of alpha, each summand carrying four signs and, on one branch, a change of class (their Prop. 8.2, (8.13)). The development proves, for Mathlib's Gaussian integers: x = 1 mod (1 + i)^3 iff Re x is odd, Im x is even and Re x + Im x = 1 mod 4; N(x) = 1 or 5 mod 8; e(x) = [N(x) = 5 mod 8] equals (N(x) - 1)/4 and Im x / 2 mod 2 and is additive; the two classes mod 4; that the exponent of the four signs vanishes mod 2 for all primary beta, d, d'; and that both branches return the class beta. It proves the sieve factor prod (1 - n^-2)^-1 sum_T (-1)^|T| prod n^-1 = prod (1 + n^-1)^-1; that twisted multiplicativity with a symbol of square 1 gives G(S)^2 = (-1)^|S| prod u; that for a finite field with q^2 elements, q = 3 mod 4, -1 is a (q+1)-th power, chi(-1) = 1 when chi^4 = 1, the Gauss sum with a Frobenius-invariant additive character is real, and (g/q)^2 = 1 for chi != 1 and psi primitive; and the Liouville twist g(nu, c) conj(u) = lambda r^2 conj(g(nu, c)), pointwise and for finite sums under an involution. The 19 selected theorem statements, with the definitions they use, are checked against the proofs by Lean's comparator and replayed in the Lean, nanoda and con-ron kernels. No sorry, no native_decide; standard axioms only.",
+  "notes": "AI assistance: the Lean code and the Python script in the folder numerics were drafted and repaired by Claude (Anthropic), an AI model, and compiled locally with lake. Every proof is checked by the Lean kernel, and Lean's comparator checks the statements against the proofs. The author, Joseph S. Farland, chose the scope, directed the work, and is responsible for the contents. No external human reviewer has checked the formalization."
+}

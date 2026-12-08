@@ -1,0 +1,6 @@
+OK  primary_iff on 729 elements; norm_mod_four/eight, quarter_eq_e, e_eq_im, class_dichotomy on 91 primary  [EXACT]
+OK  primary_mul, e_mul, sign_collapse, class_return on 42875 triples  [EXACT]
+OK  mobius_sum, sieve_factor  [EXACT]
+OK  g~(pi)^2 = -pi/|pi| at 74 split primary primes of norm < 400
+OK  g~(-q)^2 = 1 = -(-q)/|q|, g~(-q) real, at the 24 inert primes q < 200
+OK  twisted multiplicativity, squares and the Liouville identity on 84 products of two split primes, 5 twists

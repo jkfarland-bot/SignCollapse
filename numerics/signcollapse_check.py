@@ -8,7 +8,7 @@ of square 1, g~(c)^2 = lambda_L(c) c/|c| on products of two split primes, and th
 g(nu, c) conj(c)/|c| = lambda_L(c) (nu/c)_2 conj g(nu, c). Exact integer arithmetic in Part 1;
 floating point to 1e-9 in Part 2.
 
-Usage: python3 check/statements.py
+Usage: python3 numerics/signcollapse_check.py
 """
 
 import cmath

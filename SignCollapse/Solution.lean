@@ -4,8 +4,16 @@ public import SignCollapse
 
 public section
 
-/-! Each theorem below has exactly the statement of its counterpart in `Challenge.lean` and is
-proved from the development. -/
+/-!
+# Proved solution
+
+Every statement of `SignCollapse/Challenge.lean` is proved, with the same name and type, in the
+development `SignCollapse/` that this module imports: `Primary.lean` (primary Gaussian integers and
+the sign collapse), `Sieve.lean` (the sieve factor), `Squares.lean` (squares and the Liouville
+twist) and `Inert.lean` (Gauss sums at inert primes). The definitions are those of
+`SignCollapse/Defs.lean`, compared by Comparator with the copies in `SignCollapse/Challenge.lean`
+through the theorems listed in `comparator.json` whose statements use them.
+-/
 
 open ComplexConjugate
 

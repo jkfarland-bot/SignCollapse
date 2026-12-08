@@ -2,6 +2,8 @@
 
 Lean 4 / Mathlib formalization of the sign bookkeeping and the Liouville twist for normalized quartic Gauss sums over `Z[i]`, in the setting of C. David, A. Dunn, A. Hamieh and H. Lin, *Quartic Gauss sums over primes and metaplectic theta functions* (arXiv:2306.11875v5), here DDHL.
 
+Companion paper: J. S. Farland, *The sign collapse and the Liouville twist for quartic Gauss sums, formalized in Lean* (to be posted on Zenodo, 2026; the DOI will be added at release).
+
 `λ = 1 + i`. An element `x` of `Z[i]` is primary if `x ≡ 1 (mod λ³)`, and then `x ≡ 1` or `1 + λ³ (mod 4)`, the two classes `β`. `e(x) = [N(x) ≡ 5 (mod 8)]`, and `C(x, y) = ((N(x) - 1)/4)((N(y) - 1)/4)` is DDHL's (3.3).
 
 ## Statements
@@ -47,9 +49,13 @@ Toolchain: `leanprover/lean4:v4.35.0`, Mathlib `v4.35.0`.
 lake exe cache get
 lake build
 bash scripts/verify-comparator.sh
-python3 check/statements.py
+python3 numerics/signcollapse_check.py
 ```
 
-The comparator replays `Solution` against `Challenge` in the Lean, nanoda and con-ron kernels. No `sorry`, no `native_decide`; the axioms are `propext`, `Quot.sound` and `Classical.choice`.
+`SignCollapse/Challenge.lean` imports only Mathlib and states the 19 theorems with verbatim copies of the definitions of `SignCollapse/Defs.lean`; `SignCollapse/Solution.lean` proves each with the same name and type from the development. Lean's comparator (`scripts/verify-comparator.sh`, which needs bubblewrap) checks the 19 theorems listed in `comparator.json`, each statement together with the definitions it uses, against the development, and replays the proofs in the Lean, nanoda and con-ron kernels. `comparator.json` lists no definition targets, so a copied definition is compared only through the selected theorems whose statements use it. No `sorry`, no `native_decide`; the axioms are `propext`, `Quot.sound` and `Classical.choice`.
 
-`check/statements.py` checks the Gaussian-integer statements exhaustively on a box (42875 triples for the sign collapse), and computes quartic Gauss sums from the definition to check the hypotheses and conclusions of the abstract statements: `g̃(π)² = -π/|π|` at 74 split primary primes of norm below 400 and at the 24 inert primes below 200, and twisted multiplicativity, the squares and the Liouville identity on 84 products of two split primes with five twists.
+The script in `numerics/` checks the statements on examples; `numerics/README.md` says what each check tests, over what range, and whether it is exact or floating point. It is not part of the formal verification.
+
+## AI assistance
+
+The Lean code and the numerical script were drafted and repaired by Claude (Anthropic), an AI model, and compiled with lake; every proof is checked by the Lean kernel and the statements by Lean's comparator. The author, Joseph S. Farland, chose the scope and the statements, directed the work, and is responsible for the contents. No external human reviewer has checked the formalization.
